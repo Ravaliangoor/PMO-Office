@@ -1,3 +1,5 @@
+
+
 # PMO Inventory
 
 ## Project Assets
@@ -6,3 +8,7 @@
 - Software Licenses
 - Network Devices
 - Meeting Rooms
+## New Assets
+- Printer
+- Projector
+- Conference Phone
